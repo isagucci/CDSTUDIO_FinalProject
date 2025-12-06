@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Playing Time</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body class="popup">
+    <div>
+      <div class="dots-row">
+        <span class="dot filled"></span>
+        <span class="dot filled"></span>
+        <span class="dot filled"></span>
+        <span class="dot filled"></span>
+        <span class="dot filled"></span>
+        <span class="dot filled"></span>
+        <span class="dot filled"></span>
+        <span class="dot filled"></span>
+      </div>
+      <div class="dots-row">
+        <span class="dot filled"></span>
+        <span class="dot filled"></span>
+        <span class="dot filled"></span>
+        <span class="dot filled"></span>
+        <span class="dot filled"></span>
+      </div>
+
+
+      <div class="card">
+        <p class="card-title" id="cardTitle">Hey! It's time to play!</p>
+        <p class="card-subtitle" id="cardSubtitle">Select a level</p>
+      </div>
+
+      <div class="mode-row">
+        <span class="mode-label">PARTY</span>
+        <label class="switch">
+          <input type="checkbox" id="funMode" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="mode-row">
+        <span class="mode-label">SNAKE</span>
+        <label class="switch">
+          <input type="checkbox" id="evilMode" />
+          <span class="sliderE"></span>
+        </label>
+      </div>
+
+      <p id="statusText" style="font-size:9px; margin-top:10px; color:#ffffff;">
+        Fun mode: dance breaks. Evil mode: snake trap. 🐍
+      </p>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

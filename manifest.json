@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Playing time",
+  "version": "1.0",
+  "description": "Plays a sound after you've spent some time on a page.",
+  
+  "icons": {
+  "16": "images/Icon16.png",
+  "32": "images/Icon32.png",
+  "48": "images/Icon48.png",
+  "128": "images/Icon128.png"
+},
+   "action": {
+    "default_popup": "scripts/hello.html"
+  },
+
+    "content_scripts": [
+    {
+      "js": ["scripts/content.js"],
+      "matches": ["<all_urls>"]
+    } 
+  ],
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "web_accessible_resources": [
+  {
+    "resources": [
+      "sounds/ding.mp3",
+      "images/discoball.gif",
+      "images/dancer1.gif",
+      "images/dancer2.gif",
+      "images/dancer3.gif",
+      "images/dancer4.gif"
+    ],
+    "matches": ["<all_urls>"]
+  }
+]
+}
